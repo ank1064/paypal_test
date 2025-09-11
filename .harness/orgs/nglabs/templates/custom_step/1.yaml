@@ -20,7 +20,7 @@ template:
                 source:
                   type: Inline
                   spec:
-                    script: echo "New_branch"
+                    script: echo "new_commit"
                 environmentVariables: []
                 outputVariables: []
               timeout: 10m
