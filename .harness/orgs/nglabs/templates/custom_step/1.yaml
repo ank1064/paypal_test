@@ -20,7 +20,7 @@ template:
                 source:
                   type: Inline
                   spec:
-                    script: echo "connector_changed"
+                    script: echo "new_change"
                 environmentVariables: []
                 outputVariables: []
               timeout: 10m
