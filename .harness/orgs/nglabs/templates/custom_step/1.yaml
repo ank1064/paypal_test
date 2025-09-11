@@ -20,7 +20,7 @@ template:
                 source:
                   type: Inline
                   spec:
-                    script: echo "TESTTSETETET"
+                    script: echo "TESTTSETETETTEST"
                 environmentVariables: []
                 outputVariables: []
               timeout: 10m
