@@ -20,7 +20,7 @@ template:
                 source:
                   type: Inline
                   spec:
-                    script: echo "new_change_2"
+                    script: echo "new_change_3"
                 environmentVariables: []
                 outputVariables: []
               timeout: 10m
