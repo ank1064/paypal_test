@@ -20,7 +20,7 @@ template:
                 source:
                   type: Inline
                   spec:
-                    script: echo "TESTTSETETETTEST"
+                    script: echo "New_branch"
                 environmentVariables: []
                 outputVariables: []
               timeout: 10m
